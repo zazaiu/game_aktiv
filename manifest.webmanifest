@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "15 минут до полуночи",
+  "short_name": "До полуночи",
+  "description": "Новогодняя игра о воспоминаниях Актива ГУИМЦ.",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a1223",
+  "theme_color": "#0a1223",
+  "icons": [
+    { "src": "./app-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./app-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
